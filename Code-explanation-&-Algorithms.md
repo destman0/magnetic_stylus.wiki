@@ -14,12 +14,17 @@ Fig.1 - Coordinate System in the algorithm
 
 In this coordinate system, the xy plane corresponds to the plane where the smartphone and the workspace are both located. The point O, origin, is the location of the magnetic sensor. A magnet with the length l is positioned at point A (Xa, Xb, 0) on the xy plane. B (Bx, By, Bz) is the difference between the current readings and terrestrial magnetism component at O.
 First, we calculate Br:
+
 [[https://github.com/destman0/magnetic_stylus/blob/master/Image2.png|alt=coordinate diagram]]
 
 Then we use bisection method on the equation
+
 [[https://github.com/destman0/magnetic_stylus/blob/master/Image3.png|alt=coordinate diagram]]
+
  to obtain the r. When we know the r, we can calculate the actual coordinates of the magnet
+
 [[https://github.com/destman0/magnetic_stylus/blob/master/Image4.png|alt=coordinate diagram]]
+
 It is important to note that this transformation is calculated and applied to the magnetic sensor reading simultaneously, at the time when the application runs.
 
 ### 3) Workspace calibration
