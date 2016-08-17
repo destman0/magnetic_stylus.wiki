@@ -4,4 +4,6 @@ To use the application effectively the user requires some flat workspace that is
 
 The application has 2 modes: simple drawing and complex shapes. When the simple drawing mode is selected the a tiny circle is drawn at the screen location, which corresponds to the physical location of the stylus in the workspace.  The app stops drawing when it cannot detect the magnet. When running complex shapes mode the user can draw a smooth line, a rectangles, a circle and a triangle. The shape starts / stops drawing when the user taps the screen, with the whole screen acting as a trigger button for drawing shapes.
 
+[![Video thumbnail](https://img.youtube.com/vi/MWkRSeMDSmM/0.jpg)](https://www.youtube.com/watch?v=MWkRSeMDSmM)
+
 https://youtu.be/MWkRSeMDSmM
