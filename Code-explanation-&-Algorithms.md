@@ -10,7 +10,7 @@ This step is completely based on the formulas from the paper “Input Techniques
 
 [[https://github.com/destman0/magnetic_stylus/blob/master/Image1.png|alt=coordinate diagram]]
 
-Fig.1 - Coordinate System in the algorithm
+_Fig.1 - Coordinate System in the algorithm. Source: [1]._
 
 In this coordinate system, the xy plane corresponds to the plane where the smartphone and the workspace are both located. The point O, origin, is the location of the magnetic sensor. A magnet with the length l is positioned at point A (Xa, Xb, 0) on the xy plane. B (Bx, By, Bz) is the difference between the current readings and terrestrial magnetism component at O.
 First, we calculate Br:
