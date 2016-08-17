@@ -15,15 +15,15 @@ _Fig.1 - Coordinate System in the algorithm. Source: [1]._
 In this coordinate system, the xy plane corresponds to the plane where the smartphone and the workspace are both located. The point O, origin, is the location of the magnetic sensor. A magnet with the length l is positioned at point A (Xa, Xb, 0) on the xy plane. B (Bx, By, Bz) is the difference between the current readings and terrestrial magnetism component at O.
 First, we calculate Br:
 
-[[https://github.com/destman0/magnetic_stylus/blob/master/Image2.png|alt=coordinate diagram]]
+[[https://github.com/destman0/magnetic_stylus/blob/master/Image2.png|alt=formula for br]]
 
 Then we use bisection method on the equation
 
-[[https://github.com/destman0/magnetic_stylus/blob/master/Image3.png|alt=coordinate diagram]]
+[[https://github.com/destman0/magnetic_stylus/blob/master/Image3.png|alt=bisection method]]
 
  to obtain the r. When we know the r, we can calculate the actual coordinates of the magnet
 
-[[https://github.com/destman0/magnetic_stylus/blob/master/Image4.png|alt=coordinate diagram]]
+[[https://github.com/destman0/magnetic_stylus/blob/master/Image4.png|alt=formula magnet coord]]
 
 It is important to note that this transformation is calculated and applied to the magnetic sensor reading simultaneously, at the time when the application runs.
 
@@ -32,6 +32,10 @@ In order to have reference points in the physical world, the system needs to be 
 
 ### 4) Displaying the results
 At the final step we just combine all the information that we have obtained during the previous steps. We know the current magnetic reading of the sensor and it is being transformed to the coordinates on the XY plane. We know the thresholds of magnetic readings for our workspace, and by comparing our current coordinates to it allows us to estimate the position of the stylus in relation to the workspace. Having ratios of the physical workspace to the screen let us display the circle at a certain position on the screen, which reflects the position of the stylus on the physical workspace.
+
+For the detailed overview of the algorithm please see the flowchart:
+
+[[https://github.com/destman0/magnetic_stylus/blob/master/MagnetStylus.png|alt=flow chart]]
 
 ## Drawing feature
 
