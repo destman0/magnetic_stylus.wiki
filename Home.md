@@ -1,9 +1,9 @@
-[[https://github.com/destman0/magnetic_stylus/blob/master/demo_picture.png|alt=demo picture]]
-
 # Project Report - How the application works
 by 
 ### Pavel Karpashevich, 115154
 ### Mark Eisenberg, 116453
+
+[[https://github.com/destman0/magnetic_stylus/blob/master/demo_picture.png|alt=demo picture]]
 
 To use the application effectively the user requires some flat workspace that is located in the same horizontal plane as the smartphone. The workspace has a rectangular shape and should be located ideally directly to the right of the phone. The user can use a stylus with a neodymium magnet on the tip. However, it should not be held near the workspace before the application is launched. The user can then launch the application on the smartphone. After the application gets the reading of the current magnetic field, the user can bring the stylus to the workspace. Moving the stylus from corner to corner of the working environment, the user presses the corresponding buttons on the screen. After all four corners are calibrated, the user can start drawing.
 
