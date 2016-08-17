@@ -1,3 +1,5 @@
+[[https://github.com/destman0/magnetic_stylus/blob/master/demo_picture.png|alt=demo picture]]
+
 # Project Report - How the application works
 by 
 ### Pavel Karpashevich, 115154
