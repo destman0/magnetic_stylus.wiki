@@ -37,6 +37,8 @@ For the detailed overview of the algorithm please see the flowchart:
 
 [[https://github.com/destman0/magnetic_stylus/blob/master/MagnetStylus.png|alt=flow chart]]
 
+[Link to full resolution image](https://github.com/destman0/magnetic_stylus/blob/master/MagnetStylus.png)
+
 ## Drawing feature
 
 _TouchEventView.java_ 
