@@ -1,0 +1,11 @@
+In general, using a magnet as an input proved to be a quite unreliable interactive modality. The accuracy of magnet tracking was significantly decreased when there were electronic appliances and/or big metal objects in a close vicinity to the working environment. In contrast, when the environment did not have any electromagnetic interference, the achieved accuracy was sufficient for drawing complex shapes like letters. 
+
+The readings of the magnetic sensor varied greatly for each application launch, even within the same environment and workspace. That was another reason for the mandatory calibration at each application launch. Different readings made it impossible to hardcode values, which is not necessarily a bad thing. This, however, made testing during the implementation more difficult. 
+
+After long sessions of usage, application lost accuracy due to the magnetization of the phone. The only remedy to that was to reboot several times and wait for some time.
+
+Due to the method of magnetic stylus position calculation, the application doesn’t work with every Android smartphone. A crucial condition for the correct operation of the app is an Android smartphone with a support of handling uncalibrated magnetic sensor data.
+
+Another complexity, encountered not only by our team but also by the authors of the above mentioned papers, was to determine when the pen is placed down or brought up, in another words, when it is supposed to write and when it should not. In the algorithm that we have used the focus is set on obtaining precise coordinates on the horizontal plane, and the elevation of the magnet is disregarded. This is evident when the drawing stops when the user raises the stylus high enough.
+
+Another issue was the inability to see exactly on the screen where the shapes could be drawn. It was always possible to see the magnets writing location with the ‘free draw’ default functionality of the application. However when a shape was selected from the menu it was slightly difficult to judge where the beginning of the shape could be drawn. This could potentially be solved with an always-on hovering cursor on the smartphone, similar to the ‘free draw’.
