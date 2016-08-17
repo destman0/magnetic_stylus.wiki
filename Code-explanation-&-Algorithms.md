@@ -32,3 +32,12 @@ In order to have reference points in the physical world, the system needs to be 
 
 ### 4) Displaying the results
 At the final step we just combine all the information that we have obtained during the previous steps. We know the current magnetic reading of the sensor and it is being transformed to the coordinates on the XY plane. We know the thresholds of magnetic readings for our workspace, and by comparing our current coordinates to it allows us to estimate the position of the stylus in relation to the workspace. Having ratios of the physical workspace to the screen let us display the circle at a certain position on the screen, which reflects the position of the stylus on the physical workspace.
+
+## Drawing feature
+
+_TouchEventView.java_ 
+
+The drawing feature in our application is inspired by the implementation by Gabriele Mariotti [4]. The drawing part of the application is done on top of the Bitmap. The Bitmap is always required for the Canvas element. The paint object contains the information about what style of line we want to draw. “MotionEvent.ACTION_DOWN” runs when the user places their finger on to the screen. The drawing begins at this point. “MotionEvent.ACTION_MOVE” tracks the ‘x’ and ‘y’ coordinates of the moving finger and finally “MotionEvent.ACTION_UP” stops the function and the drawing is finished.
+Different drawing styles can be selected from the menu in the “MainActivity.java” class and most shapes have a formula for calculating the construction of the shape. For example the circle needs to use ‘calculateRadius’ and the ending coordinates of the corners of the rectangle depend on where they are in relation to the starting corners.
+
+The application code is set up in such a way that the coordinates of the moving magnet can be used as the ‘touch’ coordinates and the Paint object (which contains the line type, thickness and colour information) follows the movement of the magnet while the user presses their finger on the screen.
